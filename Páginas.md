@@ -1,4 +1,4 @@
- ### IMAGEM DAS 4 TELAS
+ <h1>IMAGEM DAS 4 TELAS</h1>
 
 <div align="center">
 <img src="https://github.com/Jecripto/Prototipo-e-MVP/assets/128049926/894f4045-8879-49ae-a87f-779a1cfeff6c" width="700px" height="400px"/>
@@ -27,7 +27,7 @@ Nestá tela também terá alguns texts para poder inserir a descrição dos even
 
  <br>
 <div align="justify">
-Nesta tela terá 3 imagens e 3 texts um para colocar o nome do local e outro para poder colocar uma descrição um pouco mais detalhada,
+Nesta tela terá 3 imagens e 3 text um para colocar o nome do local e outro para poder colocar uma descrição um pouco mais detalhada,
 também terá um text para colocar a data, e um único Button para o usuário clicar e ser levado a página do próprio evento e por fim 
 vai ter um Button para voltar.
 </div>
@@ -45,7 +45,7 @@ vai ter um Button para voltar.
 <div align="justify">
 Nesta tela terá uma imagem, 3 Buttons e uma barra de pesquisa. Na imagem será mostrado uma foto de uma das pontes mais conhecidas de São 
 Paulo, os Buttons seram a Home, Perfil e Pesquisa (se caso apertar ele vai retornar para a página inicial). E por fim ira ter uma barra de pesquisa;
-nesta barra de pesquisa será onde o usuário poderá pesquisar sobre algum evento espefícico;
+nesta barra de pesquisa será onde o usuário poderá pesquisar sobre algum evento específico;
 </div>
 <br><br>
 
@@ -57,9 +57,9 @@ nesta barra de pesquisa será onde o usuário poderá pesquisar sobre algum even
 </div>
 
 <br>
-Nesta página terá 1 conteiner, 3 edit text, 1 Button, 1 text e uma imagem do Parque da Independência:
+Nesta página terá 1 contêiner, 3 edit text, 1 Button, 1 text e uma imagem do Parque da Independência:
 
- - Começando pelo Conteiner, ele será branco e ficara na parte do fundo da página
+ - Começando pelo Contêiner, ele será branco e ficara na parte do fundo da página
  - As edits texts seram para colocar o Usuário, Senha e Gmail
  - O único Button será para colocar o cadastro
  - A imagem será apenas alocada a está página
@@ -71,7 +71,7 @@ Nesta página terá 1 conteiner, 3 edit text, 1 Button, 1 text e uma imagem do P
 </div>
 
 <br>
-Nesta página terá 1 conteiner, 2 edit text, 1 Button, 1 text e uma imagem noturna da Cidade de São Paulo. Tudo será muito parecido com a tela de cadastro, 
+Nesta página terá 1 contêiner, 2 edit text, 1 Button, 1 text e uma imagem noturna da Cidade de São Paulo. Tudo será muito parecido com a tela de cadastro, 
 porém agora com o objetivo de efetuar o login do cliente:
 
 - Começando pelo Container, ele será branco e ficará na parte de fundo da página
