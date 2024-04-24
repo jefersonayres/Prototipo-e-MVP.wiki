@@ -1,4 +1,4 @@
- <h1>IMAGEM DAS 4 TELAS</h1>
+ <h3>IMAGEM DAS 4 TELAS</h3>
 
 <div align="center">
 <img src="https://github.com/Jecripto/Prototipo-e-MVP/assets/128049926/894f4045-8879-49ae-a87f-779a1cfeff6c" width="700px" height="400px"/>
