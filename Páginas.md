@@ -1,5 +1,4 @@
- <h3>IMAGEM DAS 4 TELAS</h3>
-
+**<div align="center">IMAGEM DAS 4 TELAS </div>**
 <div align="center">
 <img src="https://github.com/Jecripto/Prototipo-e-MVP/assets/128049926/894f4045-8879-49ae-a87f-779a1cfeff6c" width="700px" height="400px"/>
 </div>
@@ -17,7 +16,7 @@
 Na tela de inicio terá 7 Buttons sendo 4 teles somente para os eventos e 3 telas sendo para a pesquisa, Home e Perfil.
 Nestá tela também terá alguns texts para poder inserir a descrição dos eventos e o nome dos eventos.
 </div>
-<br><br>
+
 
  <h2>Tela 2 (Página do Evento)</h2>
 
@@ -31,7 +30,7 @@ Nesta tela terá 3 imagens e 3 text um para colocar o nome do local e outro para
 também terá um text para colocar a data, e um único Button para o usuário clicar e ser levado a página do próprio evento e por fim 
 vai ter um Button para voltar.
 </div>
-<br><br>
+
 
 
  <h2>Tela 3 (Página de Pesquisa)</h2>
@@ -47,7 +46,6 @@ Nesta tela terá uma imagem, 3 Buttons e uma barra de pesquisa. Na imagem será 
 Paulo, os Buttons seram a Home, Perfil e Pesquisa (se caso apertar ele vai retornar para a página inicial). E por fim ira ter uma barra de pesquisa;
 nesta barra de pesquisa será onde o usuário poderá pesquisar sobre algum evento específico;
 </div>
-<br><br>
 
 
 <h2>Tela 4 (Página de Cadastro)</h2>
